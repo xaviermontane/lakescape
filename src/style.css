@@ -68,3 +68,42 @@ button {
 button:hover {
   background: #263442;
 }
+
+.game-container {
+  position: relative;
+}
+
+.monster-marker {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #e45e58;
+  border: 2px solid #ffaaa3;
+  box-shadow: 0 0 14px rgba(228, 94, 88, 0.8);
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  pointer-events: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.monster-marker::before {
+  content: '••';
+  color: #171b20;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-top: -4px;
+}
+
+.monster-marker::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 4px;
+  border-bottom: 2px solid #171b20;
+  border-radius: 50%;
+  top: 16px;
+}

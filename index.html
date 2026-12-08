@@ -12,21 +12,55 @@
 
   <body>
     <main class="game">
+
       <header class="game-header">
         <h1>ESCAPE THE LAKE</h1>
         <p>Find a way out.</p>
       </header>
 
+      <section class="game-info">
+        <div>
+          <span>STATUS</span>
+          <strong id="game-status">IN PROGRESS</strong>
+        </div>
+
+        <div>
+          <span>TIME</span>
+          <strong id="game-time">0.0s</strong>
+        </div>
+      </section>
+
       <section class="game-container">
-        <canvas id="game" aria-label="Escape the Lake game environment">
+        <canvas
+          id="game"
+          aria-label="Escape the Lake game environment"
+        >
           Your browser does not support HTML Canvas.
         </canvas>
+
+        <div id="monster" class="monster-marker" aria-label="Monster"></div>
+      </section>
+
+      <section class="game-message">
+        <p id="game-message">
+          Circle strategically, then make a straight dash for shore.
+        </p>
       </section>
 
       <footer class="game-footer">
         <span>WASD / ARROW KEYS</span>
-        <button id="reset">RESET</button>
+
+        <div class="game-controls">
+          <button id="hint" type="button" aria-pressed="false">
+            HINT
+          </button>
+
+          <button id="reset" type="button">
+            RESTART
+          </button>
+        </div>
       </footer>
+
     </main>
 
     <script type="module" src="/src/main.js"></script>

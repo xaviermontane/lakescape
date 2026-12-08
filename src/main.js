@@ -1,8 +1,17 @@
 import './style.css';
+import { createGame } from './game/engine.js';
 
-// Canvas initialization
 const canvas = document.querySelector('#game');
 const ctx = canvas.getContext('2d');
+
+createGame(canvas, {
+  status: document.querySelector('#game-status'),
+  timer: document.querySelector('#game-time'),
+  message: document.querySelector('#game-message'),
+  resetButton: document.querySelector('#reset'),
+  hintButton: document.querySelector('#hint'),
+  monsterElement: document.querySelector('#monster'),
+});
 
 const SIZE = 600;
 const CENTER = SIZE / 2;
